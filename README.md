@@ -24,9 +24,11 @@ big into web + infra testing, love poking at stuff to see how it breaks
  <sub>all cvss 3.1 (v4 scores are higher)</sub>
 ---
 
-### find me here
+### <p align="center">find me here</p>
 
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-aiden--mohan-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aiden-mohan/)
-- [![HackerOne](https://img.shields.io/badge/HackerOne-aidenh1-black?logo=hackerone&logoColor=white)](https://hackerone.com/aidenh1)
-- [![TryHackMe](https://img.shields.io/badge/TryHackMe-AidenMohan-red?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AidenMohan)
-- [![CTFtime](https://img.shields.io/badge/CTFtime-Profile)](https://ctftime.org/user/270373)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aiden-mohan/"><img src="https://img.shields.io/badge/LinkedIn-aiden--mohan-blue?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://hackerone.com/aidenh1"><img src="https://img.shields.io/badge/HackerOne-aidenh1-black?logo=hackerone&logoColor=white" alt="HackerOne"></a>
+  <a href="https://tryhackme.com/p/AidenMohan"><img src="https://img.shields.io/badge/TryHackMe-AidenMohan-red?logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+  <a href="https://ctftime.org/user/270373"><img src="https://img.shields.io/badge/CTFtime-Profile" alt="CTFtime"></a>
+</p>

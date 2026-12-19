@@ -21,7 +21,7 @@ big into web + infra testing, love poking at stuff to see how it breaks
 - found a SSRF control bypass in [openGraphScraper](https://github.com/jshemas/openGraphScraper) (5.3) —  [CVE-2026-156007](https://www.cve.org/CVERecord?id=CVE-2026-156007) / [GHSA-XXXX-XXXX-XXXX](#) / [Vulncheck](https://www.vulncheck.com/advisories/opengraphscraper-through-6.14.1-blacklist-bypass-via-uppercase-or-unicode-hostname)
 - found an okay DoS in [librepo](https://github.com/rpm-software-management/librepo) (4.4) — [CVE-2026-149375](https://www.cve.org/CVERecord?id=CVE-2026-149375) / [GHSA-p6gp-hrfq-93mv](https://github.com/advisories/GHSA-p6gp-hrfq-93mv) / [Ubuntu](https://ubuntu.com/security/CVE-2026-149375)
   
-all are cvss 3.1 (if 4 then scores are obv higher)
+<small>all are cvss 3.1 (if 4 then scores are obv higher)<small>
 ---
 
 ### find me here
